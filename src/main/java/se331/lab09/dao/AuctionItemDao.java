@@ -1,0 +1,16 @@
+package se331.lab09.dao;
+
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
+import se331.lab09.entity.AuctionItem;
+
+public interface AuctionItemDao {
+    Integer getAuctionItemSize();
+    Page<AuctionItem> getAuctionItems(Pageable pageable);
+    AuctionItem getAuctionItem(Long id);
+    AuctionItem save(AuctionItem auctionItem);
+    Page<AuctionItem> getAuctionItems(String description, Pageable pageable);
+
+    Page<AuctionItem> getAuctionItemsUnderMaxBid(Double maxBid, Pageable pageable);
+
+}
