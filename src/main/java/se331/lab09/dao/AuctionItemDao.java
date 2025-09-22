@@ -9,7 +9,7 @@ public interface AuctionItemDao {
     Page<AuctionItem> getAuctionItems(Pageable pageable);
     AuctionItem getAuctionItem(Long id);
     AuctionItem save(AuctionItem auctionItem);
-    Page<AuctionItem> getAuctionItems(String description, Pageable pageable);
+    Page<AuctionItem> getAuctionItems(String description,String type, Pageable pageable);
 
     Page<AuctionItem> getAuctionItemsUnderMaxBid(Double maxBid, Pageable pageable);
 

@@ -33,8 +33,8 @@ public class AuctionItemDaoImpl implements AuctionItemDao {
     }
 
     @Override
-    public  Page<AuctionItem> getAuctionItems(String description , Pageable pageable){
-        return auctionItemRepository.findByDescriptionContaining(description,pageable);
+    public  Page<AuctionItem> getAuctionItems(String description , String type , Pageable pageable){
+        return auctionItemRepository.findByDescriptionContainingOrTypeContaining(description,type,pageable);
     }
 
     @Override

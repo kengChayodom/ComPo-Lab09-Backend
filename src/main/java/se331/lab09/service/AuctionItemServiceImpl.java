@@ -24,8 +24,8 @@ public class AuctionItemServiceImpl implements AuctionItemService {
     }
 
     @Override
-    public Page<AuctionItem> getAuctionItems(String name , Pageable pageable) {
-        return auctionItemDao.getAuctionItems(name, pageable);
+    public Page<AuctionItem> getAuctionItems(String name ,String type, Pageable pageable) {
+        return auctionItemDao.getAuctionItems(name, type, pageable);
     }
 
     @Override
